@@ -6,9 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="مطعم كيان في الكوربة بمصر الجديدة: بيتزا وبرجر وساندويشات وقهوة ومشروبات باردة وساخنة، وحجز طاولات">
-    <title>المنيو | Kian Restaurant & Café</title>
+    <title>Kian Restaurant & Café</title>
     <link rel="stylesheet" href="CSS/style.css">
-    <link rel="stylesheet" href="CSS/menu.css">
     <link rel="icon" href="Image/Logo.jpg">
 
     <link rel='stylesheet'
@@ -31,8 +30,8 @@
         <nav>
             <label for="menu-toggle" class="close-btn">&times;</label>
             <ul>
-                <li><a href="index.html"> الرئيسية </a></li>
-                <li class="active"><a href="menu.html" aria-current="page"> المنيو </a></li>
+                <li class="active"><a href="index.html" aria-current="page"> الرئيسية </a></li>
+                <li><a href="menu.html"> المنيو </a></li>
                 <li><a href="reservation.html"> احجز طاولة </a></li>
                 <li><a href="teem.html">الفريق العامل </a> </li>
                 <li><a href="contact.html"> تواصل معنا </a> </li>
@@ -47,620 +46,298 @@
 
     </header>
     <main>
-        <!-- راس الصفحة -->
-        <section class="menu-hero">
-            <div class="menu-hero__overlay"></div>
-            <div class="menu-hero__content container">
 
-                <h1 class="menu-hero__title">منيو المطعم</h1>
-                <p class="menu-hero__subtitle">اختر الفئة اللي بتحبها وشوف أطباقنا الطازجة كل يوم</p>
+        <!-- الواجهة -->
+        <section class="hero">
+
+            <div class="hero_overlay"></div>
+
+            <div class="container hero_inner">
+
+                <div class="hero_content">
+
+                    <h1 class="hero_title">
+                        <span class="hero_span1">نار </span>هادية، قهوة مظبوطة،<br>
+                        وطاولة <span class="hero_span2">بتستناك</span>
+                    </h1>
+
+                    <p class="hero_text">
+                        في مكان هادئ وسط مباني الكوربة التاريخية.
+                        مشاوي على الفحم، حلويات تتحضّر كل صباح، وركن قهوة مختصة.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="menu.html" class="btn-ghost btn-solid">تصفّح المنيو</a>
+                        <a href="reservation.html" class="btn-ghost">احجز طاولة</a>
+                    </div>
+
+                    <ul class="hero_info">
+                        <li><i class="fi fi-rr-clock-three"></i> يومياً 9 ص – 2 ص</li>
+                        <li><i class="fi fi-rr-marker"></i> ميدان صلاح الدين</li>
+                        <li><i class="fi fi-rr-wifi"></i> واي فاي مجاني</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+        <section class="section" id="why">
+            <div class="container">
+
+                <h2 class="section__title">ليش تجي عنا؟</h2>
+                <p class="section__subtitle">ستة أشياء نشتغل عليها كل يوم</p>
+
+                <!-- المشاوي -->
+                <article class="row">
+                    <div class="row__media">
+                        <img class="pos-grill" src="Image/home_imag3.5.jpg" alt="فراخ مشوية على الفحم والنار تحتها"
+                            width="900" height="650">
+                        <span class="row__tag">على الفحم</span>
+                    </div>
+
+                    <div class="row__body">
+                        <span class="row__num">1</span>
+                        <h3>مشاوي مرتّبة على الفحم</h3>
+
+                        <p>
+                            اللحم يوصلنا طازج كل صباح، ويتتبّل في المطبخ على مراحل،
+                            وما بيوصل الفحم إلا وقت ما تطلبه. السيخ ينزل على طاولتك
+                            وهو لسه ساخن، مش مسخّن من قبل.
+                        </p>
+
+                        <ul class="row__list">
+                            <li>لحم وفراخ طازجة يومياً</li>
+                            <li>تتبيلة البيت بدون ألوان صناعية</li>
+                            <li>الشوي يبدأ بعد الطلب مباشرة</li>
+                        </ul>
+
+                        <a href="menu.html" class="link-arrow">شوف أطباق المشاوي</a>
+                    </div>
+                </article>
+
+                <!-- البيتزا -->
+                <article class="row">
+                    <div class="row__media">
+                        <img src="Image/mune_13.jpg" alt="بيتزا خضار بالموتزاريلا والزيتون والفلفل" width="900"
+                            height="650">
+                        <span class="row__tag">من الفرن</span>
+                    </div>
+
+                    <div class="row__body">
+                        <span class="row__num">2</span>
+                        <h3>بيتزا بعجينة بتتعمل كل يوم</h3>
+
+                        <p>
+                            العجينة بتتحضّر الصبح وبتاخد وقتها تخمر، وما بتدخل الفرن
+                            إلا لما تطلبها. بتوصلك طرية من جوا ومقرمشة من برا،
+                            والجبنة لسه بتمط.
+                        </p>
+
+                        <ul class="row__list">
+                            <li>عجينة طازة بتتحضّر يومياً</li>
+                            <li>موتزاريلا وصلصة طماطم من المطبخ</li>
+                            <li>مارجريتا، خضار، وأنواع تانية</li>
+                        </ul>
+
+                        <a href="menu.html" class="link-arrow">شوف أنواع البيتزا</a>
+                    </div>
+                </article>
+
+                <!-- الأكل الشرقي -->
+                <article class="row">
+                    <div class="row__media">
+                        <img src="Image/mune_8.jpg" alt="مسخّن فراخ بالبصل والسمّاق واللوز" width="900" height="650">
+                        <span class="row__tag">أكل بيتي</span>
+                    </div>
+
+                    <div class="row__body">
+                        <span class="row__num">3</span>
+                        <h3>أكل شرقي بطعم البيت</h3>
+
+                        <p>
+                            المقلوبة والمسخّن والفتة والمحشي بتتطبخ زي ما بتتطبخ بالبيت،
+                            على نار هادية وبالبهارات اللي بنخلطها بإيدنا.
+                            طبق يكفي ويشبع، ومناسب للعزومات.
+                        </p>
+
+                        <ul class="row__list">
+                            <li>مقلوبة ومسخّن وفتة ومحشي</li>
+                            <li>بهارات البيت بدون إضافات</li>
+                            <li>صواني عزومات بالطلب المسبق</li>
+                        </ul>
+
+                        <a href="menu.html" class="link-arrow">شوف الأكل الشرقي</a>
+                    </div>
+                </article>
+
+                <!-- الأكل الغربي -->
+                <article class="row">
+                    <div class="row__media">
+                        <img src="Image/home_imag3.15.jpg" alt="لازانيا باللحمة والجبنة الذايبة" width="900"
+                            height="650">
+                        <span class="row__tag">غربي</span>
+                    </div>
+
+                    <div class="row__body">
+                        <span class="row__num">4</span>
+                        <h3>أطباق غربية للي بيحب يغيّر</h3>
+
+                        <p>
+                            لازانيا من الفرن، برجر فراخ كرسبي، وشرائح لحم مشوية،
+                            كلها بتتحضّر بنفس اهتمامنا بالأكل الشرقي.
+                            خيار حلو للجلسات السريعة أو مع الأصحاب.
+                        </p>
+
+                        <ul class="row__list">
+                            <li>لازانيا وبرجر وستيك</li>
+                            <li>صوصات بتتعمل في المطبخ</li>
+                            <li>بطاطس طازة مع كل طبق</li>
+                        </ul>
+
+                        <a href="menu.html" class="link-arrow">شوف الأكل الغربي</a>
+                    </div>
+                </article>
+
+                <!-- الحلويات -->
+                <article class="row">
+                    <div class="row__media">
+                        <img class="pos-low" src="Image/dessert_cheesecake.jpg"
+                            alt="تشيز كيك بصوص التوت من مطبخ الحلويات" width="900" height="650">
+                        <span class="row__tag">يومياً</span>
+                    </div>
+
+                    <div class="row__body">
+                        <span class="row__num">5</span>
+                        <h3>حلويات تتحضّر كل صباح</h3>
+
+                        <p>
+                            عندنا مطبخ حلويات منفصل يبدأ شغله الساعة سبعة الصبح.
+                            التشيز كيك والبراوني والكنافة كلها تتعمل في نفس اليوم،
+                            وما بنخزّن حاجة لليوم التالي.
+                        </p>
+
+                        <ul class="row__list">
+                            <li>تتحضّر في نفس اليوم ولا تُخزَّن</li>
+                            <li>كيك مناسبات بالطلب المسبق</li>
+                            <li>خيارات أقل سكراً عند الطلب</li>
+                        </ul>
+
+                        <a href="menu.html" class="link-arrow">شوف قائمة الحلويات</a>
+                    </div>
+                </article>
+
+                <!-- القهوة -->
+                <article class="row">
+                    <div class="row__media">
+                        <img class="pos-mid" src="Image/home_imag2.3.jpg" alt="كوب قهوة مختصة بتحضير الباريستا"
+                            width="900" height="650">
+                        <span class="row__tag">مختصة</span>
+                    </div>
+
+                    <div class="row__body">
+                        <span class="row__num">6</span>
+                        <h3>ركن قهوة مختصة</h3>
+
+                        <p>
+                            حبوب مختارة وتحميص متوسط، والباريستا يضبط الطحن لكل مشروب
+                            على حدة. تقدر تاخد فنجانك وتقعد تشتغل، فيه مقابس كهرباء
+                            وواي فاي على كل الطاولات.
+                        </p>
+
+                        <ul class="row__list">
+                            <li>إسبريسو وفلات وايت وسبانيش لاتيه</li>
+                            <li>خيارات حليب نباتي بدون فرق سعر</li>
+                            <li>مقابس كهرباء وواي فاي مجاني</li>
+                        </ul>
+
+                        <a href="menu.html" class="link-arrow">شوف قائمة المشروبات</a>
+                    </div>
+                </article>
+
             </div>
         </section>
 
-        <div class="container menu-wrapper">
+        <section class="section section--alt" id="gallery">
+            <div class="container">
 
-            <!-- أزرار الفلترة -->
-            <input class="filter-input" type="radio" name="category" id="cat-all" checked>
-            <input class="filter-input" type="radio" name="category" id="cat-appetizers">
-            <input class="filter-input" type="radio" name="category" id="cat-mains">
-            <input class="filter-input" type="radio" name="category" id="cat-breakfast">
-            <input class="filter-input" type="radio" name="category" id="cat-drinks">
-            <input class="filter-input" type="radio" name="category" id="cat-desserts">
+                <h2 class="section__title">من داخل المطعم</h2>
+                <p class="section__subtitle">لقطات من المطبخ والصالة وأطباق اليوم</p>
 
-            <div class="filters" role="group" aria-label="فئات الطعام">
-                <label class="filter-btn" for="cat-all">الكل</label>
-                <label class="filter-btn" for="cat-appetizers">مقبّلات</label>
-                <label class="filter-btn" for="cat-mains">اطباق رئيسية</label>
-                <label class="filter-btn" for="cat-breakfast">فطار</label>
-                <label class="filter-btn" for="cat-drinks">مشروبات</label>
-                <label class="filter-btn" for="cat-desserts">حلويات</label>
-            </div>
+                <div class="home-gallery">
 
-            <!-- شبكة الأطباق -->
-
-            <section class="menu-grid" aria-label="قائمة الأطباق">
-                <!-- مقبّلات -->
-
-                <article class="dish dish--appetizers">
-                    <div class="dish__img">
-                        <img src="Image/mune_3.jpg" alt="طبق حمّص بالطحينة وزيت الزيتون والحمص الحب" loading="lazy">
-                        <span class="badge">نباتي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">حمّص بالطحينة</h3>
-                        <p class="dish__desc">حمّص مخفوق بالطحينة وزيت الزيتون، مزيّن بالحمص الحب والنعناع.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">85 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--appetizers">
-                    <div class="dish__img">
-                        <img src="Image/mune_4.jpg" alt="طبق تبّولة بالبقدونس والطماطم والليمون" loading="lazy">
-                        <span class="badge">نباتي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">تبّولة</h3>
-                        <p class="dish__desc">بقدونس مفروم ناعم مع البرغل والطماطم والنعناع وعصير الليمون.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">95 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--appetizers">
-                    <div class="dish__img">
-                        <img src="Image/home_imag3.13.jpg" alt="سمبوسك مقرمش مع صوص حار" loading="lazy">
-                        <span class="badge">الأكثر طلباً</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">سمبوسك</h3>
-                        <p class="dish__desc">عجينة مقرمشة محشية لحمة مفرومة أو جبنة، تتقدّم مع الصوص الحار.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">120 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--appetizers">
-                    <div class="dish__img">
-                        <img src="Image/mune_2.jpg" alt="قطع كبة مقلية محشية باللحم والصنوبر مع الزبادي"
+                    <figure class="gallery__item gallery__item--big">
+                        <img src="Image/home_imag3.22.jpg.png" alt="الجلسة الخارجية لمطعم كيان على النجيل"
                             loading="lazy">
-                        <span class="badge">مقلي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">كبة مقلية</h3>
-                        <p class="dish__desc">برغل ولحم مفروم محشية بالبصل والصنوبر، تتقدّم مع صوص الزبادي.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">150 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
+                        <figcaption>
+                            <strong>الجلسة الخارجية</strong>
+                            <span>طاولات على النجيل وسط مباني الكوربة</span>
+                        </figcaption>
+                    </figure>
 
-                <article class="dish dish--appetizers">
-                    <div class="dish__img">
-                        <img src="Image/mune_7.jpg" alt="صحن فتّوش بالخضار والعيش المحمّص" loading="lazy">
-                        <span class="badge">نباتي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">فتّوش</h3>
-                        <p class="dish__desc">خس وطماطم وخيار ونعناع مع عيش محمّص ودبس رمان وسمّاق.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">95 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
+                    <figure class="gallery__item gallery__item--tall">
+                        <img src="Image/home_imag3.23.png" alt="الباريستا يحضّر المشروبات خلف البار" loading="lazy">
+                        <figcaption>
+                            <strong>ركن القهوة</strong>
+                            <span>الباريستا بيحضّر مشروبك قدامك</span>
+                        </figcaption>
+                    </figure>
 
-                <!-- أطباق رئيسية -->
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/home_imag2.5.jpg" alt="أوراك فراخ مشوية على الفحم والنار تحتها"
-                            loading="lazy">
-                        <span class="badge">على الفحم</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">فراخ مشوية على الفحم</h3>
-                        <p class="dish__desc">نص فرخة متبّلة بتتبيلة البيت ومشوية على الفحم، مع رز وسلطة.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">320 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
+                    <figure class="gallery__item">
                         <img src="Image/home_imag3.5.jpg" alt="مشاوي مشكّلة على الشواية" loading="lazy">
-                        <span class="badge">مميّز</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">مشاوي مشكّلة</h3>
-                        <p class="dish__desc">كفتة وريش وشيش طاووق على الفحم، مع رز وعيش وطحينة. تكفي شخصين.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">520 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
+                        <figcaption>
+                            <strong>المشاوي</strong>
+                            <span>تنشوى على الفحم بعد الطلب</span>
+                        </figcaption>
+                    </figure>
 
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/home_imag2.2.jpg" alt="شرائح لحم تتشوى على الفحم" loading="lazy">
-                        <span class="badge">على الفحم</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">شرائح لحم مشوية</h3>
-                        <p class="dish__desc">شرائح لحم بقري متبّلة ومشوية على نار هادية، مع بطاطس وصوص البيت.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">420 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/home_imag3.17.jpg" alt="سمك دنيس مشوي مع ليمون وطماطم" loading="lazy">
-                        <span class="badge">طازج</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">سمك دنيس مشوي</h3>
-                        <p class="dish__desc">سمك دنيس طازج متبّل بالكمّون والثوم، مشوي مع ليمون وطماطم وبصل.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">390 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/home_imag3.10.jpg" alt="فتة باللحمة في طاجن فخار" loading="lazy">
-                        <span class="badge">الأكثر طلباً</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">فتة باللحمة</h3>
-                        <p class="dish__desc">رز وعيش محمّص وصلصة طماطم بالخل والتوم، وفوقها قطع لحمة طرية.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">340 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/home_imag3.9.jpg" alt="ورق عنب بالكوارع في طاجن فخار" loading="lazy">
-                        <span class="badge">بيتي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">ورق عنب بالكوارع</h3>
-                        <p class="dish__desc">ورق عنب محشي رز ومتسبّك مع الكوارع في طاجن فخار.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">280 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/home_imag3.7.jpg" alt="صينية محشي مشكّل كوسة وباذنجان وكرنب وورق عنب"
-                            loading="lazy">
-                        <span class="badge">بيتي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">محشي مشكّل</h3>
-                        <p class="dish__desc">كوسة وباذنجان وفلفل وكرنب وورق عنب، محشية رز بالخلطة البيتي.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">260 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/mune_1.jpg" alt="باذنجان محشي باللحمة المفرومة في الفرن" loading="lazy">
-                        <span class="badge">من الفرن</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">باذنجان باللحمة</h3>
-                        <p class="dish__desc">باذنجان محشي لحمة مفرومة بالطماطم، مطبوخ في الفرن.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">230 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/home_imag3.15.jpg" alt="لازانيا باللحمة والجبنة الذايبة" loading="lazy">
-                        <span class="badge">من الفرن</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">لازانيا باللحمة</h3>
-                        <p class="dish__desc">طبقات مكرونة باللحمة المفرومة والصلصة والموتزاريلا الذايبة.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">270 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/home_imag3.16.jpg" alt="برجر فراخ كرسبي بالجبنة والخس" loading="lazy">
-                        <span class="badge">جديد</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">برجر فراخ كرسبي</h3>
-                        <p class="dish__desc">صدر فراخ مقرمش مع جبنة وخس وطماطم وصوص البيت، مع بطاطس.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">220 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/home_imag3.11.jpg" alt="طبق كشري بالصلصة والبصل المحمّر" loading="lazy">
-                        <span class="badge">سريع</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">كشري</h3>
-                        <p class="dish__desc">رز وعدس ومكرونة مع صلصة الطماطم والدقة والبصل المحمّر.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">110 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/mune_6.jpg" alt="مقلوبة فراخ بالرز والجزر والباذنجان" loading="lazy">
-                        <span class="badge">طبق اليوم</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">مقلوبة فراخ</h3>
-                        <p class="dish__desc">رز مبهّر مع باذنجان وجزر وقطع فراخ محمّرة، بتتقلب قدامك على الصينية.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">340 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/mune_8.jpg" alt="مسخّن فراخ بالبصل والسمّاق واللوز" loading="lazy">
-                        <span class="badge">مميّز</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">مسخّن فراخ</h3>
-                        <p class="dish__desc">عيش طابون بالبصل والسمّاق وزيت الزيتون، وفوقه فراخ مشوية ولوز محمّص.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">360 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/mune_10.jpg" alt="طبق برياني لحم بالرز المبهّر" loading="lazy">
-                        <span class="badge">حار شوية</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">برياني لحم</h3>
-                        <p class="dish__desc">رز بسمتي بالبهارات والزعفران مع قطع لحم ضاني طرية وبصل مقرمش.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">380 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/mune_11.jpg" alt="أسياخ كفتة مشوية على العيش مع ليمون وصوص أخضر"
-                            loading="lazy">
-                        <span class="badge">على الفحم</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">كفتة على الفحم</h3>
-                        <p class="dish__desc">أسياخ كفتة لحم بالبقدونس والبصل على الفحم، مع عيش وطحينة وسلطة.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">330 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/mune_9.jpg" alt="رز بالخلطة باللحمة المفرومة والبسلة واللوز" loading="lazy">
-                        <span class="badge">بيتي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">رز بالخلطة</h3>
-                        <p class="dish__desc">رز بسمتي مع لحمة مفرومة وبسلة، وفوقه لوز وكاجو محمّص.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">260 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img class="pos-low" src="Image/home_imag3.8.jpg" alt="حمام محشي فريك على السلطة"
-                            loading="lazy">
-                        <span class="badge">مميّز</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">حمام محشي</h3>
-                        <p class="dish__desc">جوز حمام محشي فريك ومحمّر في الفرن، مع سلطة وصوص طحينة.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">450 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/mune_12.jpg" alt="بيتزا مارجريتا بالموتزاريلا والريحان" loading="lazy">
-                        <span class="badge">من الفرن</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">بيتزا مارجريتا</h3>
-                        <p class="dish__desc">عجينة رقيقة من فرن الحطب مع صلصة طماطم وموتزاريلا وريحان.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">210 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--mains">
-                    <div class="dish__img">
-                        <img src="Image/mune_13.jpg" alt="بيتزا خضار بالزيتون والفلفل والمشروم" loading="lazy">
-                        <span class="badge">نباتي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">بيتزا خضار</h3>
-                        <p class="dish__desc">موتزاريلا مع فلفل ألوان ومشروم وزيتون أسود وطماطم.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">230 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- فطار -->
-
-                <article class="dish dish--breakfast">
-                    <div class="dish__img">
-                        <img src="Image/mune_21.jpg" alt="صينية فطار مصري فول وطعمية وبيض وعيش بلدي" loading="lazy">
-                        <span class="badge">كل صباح</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">فطار مصري</h3>
-                        <p class="dish__desc">فول بالزيت وطعمية وبيض مسلوق وباذنجان مقلي وبطاطس وسلطة وعيش بلدي.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">180 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--breakfast">
-                    <div class="dish__img">
-                        <img src="Image/mune_20.jpg" alt="سفرة فطار مشكّلة بالأجبان والوافل والفواكه" loading="lazy">
-                        <span class="badge">لـ 4 أشخاص</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">فطار كيان المشكّل</h3>
-                        <p class="dish__desc">أجبان ولبنة وحمّص وزيتون وبوريك ووافل وفواكه ومخبوزات طازة. يكفي 4.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">650 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- مشروبات -->
-
-                <article class="dish dish--drinks">
-                    <div class="dish__img">
+                    <figure class="gallery__item">
                         <img src="Image/drink_mojito.jpg" alt="مشروب موهيتو بالنعناع والليمون" loading="lazy">
-                        <span class="badge">منعش</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">موهيتو</h3>
-                        <p class="dish__desc">ليمون ونعناع طازج مع صودا وثلج، أنسب مشروب للجو الحر.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">110 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
+                        <figcaption>
+                            <strong>موهيتو منعش</strong>
+                            <span>مشروب الأجواء الحارة</span>
+                        </figcaption>
+                    </figure>
 
-                <article class="dish dish--drinks">
-                    <div class="dish__img">
-                        <img src="Image/home_imag2.3.jpg" alt="كوب لاتيه برسمة على الوجه" loading="lazy">
-                        <span class="badge">ساخن</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">لاتيه</h3>
-                        <p class="dish__desc">دبل إسبريسو مع حليب مبخّر ورغوة ناعمة. متاح بحليب نباتي.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">95 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
+                    <figure class="gallery__item">
+                        <img src="Image/home_imag3.17.jpg" alt="سمك مشوي مع ليمون وطماطم" loading="lazy">
+                        <figcaption>
+                            <strong>سمك مشوي</strong>
+                            <span>متبّل ومشوي على الفحم</span>
+                        </figcaption>
+                    </figure>
 
-                <article class="dish dish--drinks">
-                    <div class="dish__img">
-                        <img src="Image/home_imag3.23.png" alt="الباريستا بيحضّر مشروب خلف البار" loading="lazy">
-                        <span class="badge">من البار</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">مشروب الباريستا</h3>
-                        <p class="dish__desc">اختيار الباريستا لليوم، اسأل عنه وقت الطلب وهو يحضّرهولك قدامك.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">120 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
+                    <figure class="gallery__item">
+                        <img src="Image/home_imag3.16.jpg" alt="برجر فراخ كرسبي بالجبنة" loading="lazy">
+                        <figcaption>
+                            <strong>برجر كرسبي</strong>
+                            <span>فراخ مقرمشة وصوص البيت</span>
+                        </figcaption>
+                    </figure>
 
-                <!-- حلويات -->
+                    <figure class="gallery__item">
+                        <img src="Image/home_imag3.10.jpg" alt="فتة باللحمة في طاجن فخار" loading="lazy">
+                        <figcaption>
+                            <strong>فتة باللحمة</strong>
+                            <span>في طاجن فخار زي البيت</span>
+                        </figcaption>
+                    </figure>
 
-                <article class="dish dish--desserts">
-                    <div class="dish__img">
-                        <img src="Image/mune_5.jpg" alt="كنافة بالقشطة مزيّنة بالفستق" loading="lazy">
-                        <span class="badge">الأكثر طلباً</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">كنافة بالقشطة</h3>
-                        <p class="dish__desc">كنافة ناعمة محشية قشطة، بالشربات الدافي والفستق المجروش.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">160 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
+                    <figure class="gallery__item">
+                        <img src="Image/home_imag3.13.jpg" alt="سمبوسك مقرمش مع صوص حار" loading="lazy">
+                        <figcaption>
+                            <strong>سمبوسك</strong>
+                            <span>مقرمش وطازة مع الصوص</span>
+                        </figcaption>
+                    </figure>
 
-                <article class="dish dish--desserts">
-                    <div class="dish__img">
-                        <img src="Image/dessert_cheesecake.jpg" alt="تشيز كيك بصوص التوت" loading="lazy">
-                        <span class="badge">مميّز</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">تشيز كيك</h3>
-                        <p class="dish__desc">تشيز كيك على طبقة بسكويت، مع صوص التوت وشوكولاتة بيضا.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">180 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
+                </div>
 
-                <article class="dish dish--desserts">
-                    <div class="dish__img">
-                        <img src="Image/mune_14.jpg" alt="قطعة عيش السرايا بالفستق وورد مجفف" loading="lazy">
-                        <span class="badge">بارد</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">عيش السرايا</h3>
-                        <p class="dish__desc">عيش محمّص بالشربات وطبقة قشطة، وفوقه فستق مجروش وورد مجفف.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">140 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
+                <p>
+                    <a href="reservation.html" class="btn-ghost btn-solid">احجز طاولتك الآن</a>
+                </p>
 
-                <article class="dish dish--desserts">
-                    <div class="dish__img">
-                        <img src="Image/mune_15.jpg" alt="قطايف عصافيري محشية قشطة وفستق" loading="lazy">
-                        <span class="badge">مميّز</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">قطايف عصافيري</h3>
-                        <p class="dish__desc">قطايف محشية قشطة طازة وأطرافها بالفستق، مع شربات بماء الورد.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">150 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--desserts">
-                    <div class="dish__img">
-                        <img src="Image/mune_17.jpg" alt="أصابع بقلاوة ملفوفة بالشربات والفستق" loading="lazy">
-                        <span class="badge">شرقي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">أصابع بقلاوة</h3>
-                        <p class="dish__desc">عجينة رقيقة ملفوفة ومحشية فستق، ومسقية بشربات دافي.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">170 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--desserts">
-                    <div class="dish__img">
-                        <img class="pos-low" src="Image/mune_19.jpg" alt="حلاوة الجبن محشية قشطة بالفستق"
-                            loading="lazy">
-                        <span class="badge">الأكثر طلباً</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">حلاوة الجبن</h3>
-                        <p class="dish__desc">عجينة جبن ناعمة محشية قشطة، مع فستق مجروش وشربات.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">160 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--desserts">
-                    <div class="dish__img">
-                        <img src="Image/mune_18.jpg" alt="قطع بسبوسة بجوز الهند والفستق" loading="lazy">
-                        <span class="badge">بيتي</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">بسبوسة</h3>
-                        <p class="dish__desc">بسبوسة بجوز الهند مسقية بالشربات ومزيّنة بالفستق.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">110 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="dish dish--desserts">
-                    <div class="dish__img">
-                        <img src="Image/mune_16.jpg" alt="تولومبا بالشربات والفستق" loading="lazy">
-                        <span class="badge">ساخن</span>
-                    </div>
-                    <div class="dish__body">
-                        <h3 class="dish__name">تولومبا</h3>
-                        <p class="dish__desc">أصابع عجينة مقرمشة مقلية ومسقية بالشربات، وفوقها فستق.</p>
-                        <div class="dish__footer">
-                            <span class="dish__price">120 <small>ج.م</small></span>
-                            <button type="button" class="dish__btn">أضف للطلب</button>
-                        </div>
-                    </div>
-                </article>
-            </section>
-
-        </div>
-        <!-- شريط السلة -->
-        <div class="cart-bar" id="cartBar" role="status" aria-live="polite">
-            <div class="cart-bar__info">
-                <span class="cart-bar__icon" aria-hidden="true"><i class="fi fi-rr-shopping-cart"></i></span>
-                <span><span id="cartCount">0</span> أصناف بالطلب</span>
-                <strong id="cartTotal">0 ج.م</strong>
             </div>
-            <a href="reservation.html#order" class="cart-bar__btn">إتمام الطلب ←</a>
-        </div>
+        </section>
+
     </main>
     <footer>
         <div class="footer_gredn">
