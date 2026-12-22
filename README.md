@@ -110,5 +110,5 @@ Final Project/
 
 ## Author
 
-**[ Eng.Noorideb I.A.Ibrahim ]**
+**Eng.Noorideb I.A.Ibrahim**
 Web Programming 1 — Final Project
