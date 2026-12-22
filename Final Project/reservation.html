@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="مطعم كيان في الكوربة بمصر الجديدة: بيتزا وبرجر وساندويشات وقهوة ومشروبات باردة وساخنة، وحجز طاولات">
+    <title>احجز طاولة | Kian Restaurant & Café</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/footer.css">
+    <link rel="stylesheet" href="CSS/reservation.css">
+    <link rel="icon" href="Image/Logo.jpg">
+
+    <link rel='stylesheet'
+        href='https://cdn-uicons.flaticon.com/4.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-brands/css/uicons-brands.css'>
+</head>
+
+<body>
+    <header>
+
+        <!-- زر القائمة (يظهر فقط على الشاشات الصغيرة) -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        <label for="menu-toggle" class="overlay"></label>
+        <div class="logo">
+            <img src="Image/Logo.jpg" alt="شعار مطعم كيان">
+            <p>Kian Restaurant & Café </p>
+
+        </div>
+
+        <nav>
+            <label for="menu-toggle" class="close-btn">&times;</label>
+            <ul>
+                <li><a href="index.html"> الرئيسية </a></li>
+                <li><a href="menu.html"> المنيو </a></li>
+                <li class="active"><a href="reservation.html" aria-current="page"> احجز طاولة </a></li>
+                <li><a href="teem.html">الفريق العامل </a> </li>
+                <li><a href="contact.html"> تواصل معنا </a> </li>
+
+            </ul>
+        </nav>
+
+        <!-- سلة الطلب: لونها بيتغير لما يكون فيها اصناف -->
+        <a href="reservation.html#order" class="nav-cart" id="navCart" aria-label="سلة الطلب فاضية">
+            <i class="fi fi-rr-shopping-cart" aria-hidden="true"></i>
+            <span class="nav-cart__count" id="navCartCount">0</span>
+        </a>
+
+    </header>
+    <main class="booking">
+
+        <!-- ===== راس الصفحة ===== -->
+        <section class="booking-hero">
+            <div class="container booking-hero__content">
+
+                <h1 class="booking-hero__title">احجز <span>طاولتك</span> قبل ما تفوت عليك </h1>
+                <p class="booking-hero__subtitle">املأ البيانات التالية وسنتواصل معك لتأكيد الحجز</p>
+
+            </div>
+        </section>
+
+        <div class="container">
+
+            <!-- ===== كرت الحجز ===== -->
+            <section class="booking-card" aria-label="نموذج الحجز">
+                <div class="booking-success" id="bookingSuccess" hidden>
+                    <span class="booking-success__icon" aria-hidden="true">✓</span>
+                    <div>
+                        <h2>تم استلام حجزك</h2>
+                        <p></p>
+                    </div>
+                </div>
+
+                <form id="reservationForm" action="#" method="post">
+
+                    <!-- الخطوة 1 -->
+                    <div class="step">
+                        <div class="step__head">
+                            <span class="step__num">1</span>
+                            <div>
+                                <h2>بياناتك الأساسية</h2>
+                                <p>عشان نقدر نحكي ونتواصل معك</p>
+                            </div>
+                        </div>
+
+                        <div class="step__grid step__grid--3">
+                            <div class="field">
+                                <label for="name">الاسم الكامل <span class="required"
+                                        aria-hidden="true">*</span></label>
+                                <input type="text" id="name" name="name" placeholder="مثال: أحمد محمود" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="email">البريد الإلكتروني <span class="required"
+                                        aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="phone">رقم الجوال <span class="required" aria-hidden="true">*</span></label>
+                                <input type="tel" id="phone" name="phone" placeholder="01012345678" maxlength="11"
+                                    pattern="01[0-9]{9}" title="رقم جوال مصري من 11 رقم يبدأ بـ 01" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الخطوة 2 -->
+
+                    <div class="step">
+                        <div class="step__head">
+                            <span class="step__num">2</span>
+                            <div>
+                                <h2>موعد الحجز</h2>
+                                <p>اختر اليوم والوقت وعدد الضيوف، عشان نكون مستعدين لاستقبالك</p>
+                            </div>
+                        </div>
+
+                        <div class="step__grid step__grid--3">
+                            <div class="field">
+                                <label for="date">التاريخ <span class="required" aria-hidden="true">*</span></label>
+                                <input type="date" id="date" name="date" min="2026-12-21" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="time">الوقت <span class="required" aria-hidden="true">*</span></label>
+                                <select id="time" name="time" required>
+                                    <option value="">اختر الوقت</option>
+                                    <option value="12:00">12:00 ظهراً</option>
+                                    <option value="14:00">02:00 بعد الظهر</option>
+                                    <option value="16:00">04:00 عصراً</option>
+                                    <option value="18:00">06:00 مساءً</option>
+                                    <option value="20:00">08:00 مساءً</option>
+                                    <option value="22:00">10:00 مساءً</option>
+                                </select>
+                            </div>
+
+                            <div class="field">
+                                <label for="guests">عدد الأشخاص <span class="required"
+                                        aria-hidden="true">*</span></label>
+                                <input type="number" id="guests" name="guests" min="1" max="20" value="2" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الخطوة 3 -->
+                    <div class="step">
+                        <div class="step__head">
+                            <span class="step__num">3</span>
+                            <div>
+                                <h2>تفاصيل الجلسة</h2>
+                                <p>اختر شكل المكان اللي بيريحك وبيناسبك</p>
+                            </div>
+                        </div>
+
+                        <!-- أزرار راديو: اختيار واحد فقط -->
+                        <fieldset>
+                            <legend>نوع الجلسة <span class="required" aria-hidden="true">*</span></legend>
+                            <div class="choices">
+                                <label class="choice">
+                                    <input type="radio" name="seating" value="indoor" required>
+                                    <span class="choice__box">
+                                        <span class="choice__icon"><i class="fi fi-rr-air-conditioner"></i></span>
+                                        <span class="choice__text">جلسة داخلية مكيّفة</span>
+                                    </span>
+                                </label>
+                                <label class="choice">
+                                    <input type="radio" name="seating" value="outdoor">
+                                    <span class="choice__box">
+                                        <span class="choice__icon"><i class="fi fi-rr-bench-tree"></i></span>
+                                        <span class="choice__text">جلسة خارجية</span>
+                                    </span>
+                                </label>
+                                <label class="choice">
+                                    <input type="radio" name="seating" value="family">
+                                    <span class="choice__box">
+                                        <span class="choice__icon"><i class="fi fi-rr-family-dress"></i></span>
+                                        <span class="choice__text">قسم العائلات</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <!-- مربعات اختيار: اختيار متعدد -->
+                        <fieldset>
+                            <legend>خدمات إضافية (اختياري)</legend>
+                            <div class="choices">
+                                <label class="choice">
+                                    <input type="checkbox" name="extras" value="cake">
+                                    <span class="choice__box">
+                                        <span class="choice__icon"><i class="fi fi-rr-cake-birthday"></i></span>
+                                        <span class="choice__text">كعكة مناسبة</span>
+                                    </span>
+                                </label>
+                                <label class="choice">
+                                    <input type="checkbox" name="extras" value="highchair">
+                                    <span class="choice__box">
+                                        <span class="choice__icon"><i class="fi fi-rr-baby"></i></span>
+                                        <span class="choice__text">كرسي أطفال</span>
+                                    </span>
+                                </label>
+                                <label class="choice">
+                                    <input type="checkbox" name="extras" value="quiet">
+                                    <span class="choice__box">
+                                        <span class="choice__icon"><i class="fi fi-rr-music-slash"></i></span>
+                                        <span class="choice__text">طاولة هادئة</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <!-- الخطوة 4: الطلب من المنيو (اختياري) -->
+                    <div class="step" id="order">
+                        <div class="step__head">
+                            <span class="step__num">4</span>
+                            <div>
+                                <h2>طلبك من المنيو <small>(اختياري)</small></h2>
+                                <p>زيد أو نقّص الكمية، وطلبك بيكون جاهز على موعدك</p>
+                            </div>
+                        </div>
+
+                        <!-- لما تكون السلة فاضية -->
+                        <div class="order-empty" id="orderEmpty">
+                            <span class="order-empty__icon" aria-hidden="true"><i
+                                    class="fi fi-rr-shopping-cart"></i></span>
+                            <p>لسا ما اخترت أي صنف. الطلب مش إجباري، وتقدر تحجز طاولة بس.</p>
+                            <a href="menu.html" class="b-btn b-btn--outline b-btn--sm">اختر من المنيو</a>
+                        </div>
+
+                        <!-- لما يكون فيها اصناف (بتنبنى بـ JavaScript) -->
+
+                        <div class="order-box" id="orderBox" hidden>
+                            <ul class="order-list" id="orderList"></ul>
+
+                            <div class="order-summary">
+                                <a href="menu.html" class="order-more">+ أضف أصناف ثانية</a>
+                                <div class="order-summary__total">
+                                    <span>المجموع الكلي</span>
+                                    <strong id="orderTotal">0 ج.م</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <input type="hidden" name="order" id="orderInput">
+                    </div>
+
+                    <!-- الخطوة 5 -->
+                    <div class="step">
+                        <div class="step__head">
+                            <span class="step__num">5</span>
+                            <div>
+                                <h2>ملاحظات</h2>
+                                <p>أي طلب خاص بتحب نعرفه</p>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="notes">ملاحظات إضافية</label>
+                            <textarea id="notes" name="notes" rows="4"
+                                placeholder="اكتب أي طلب خاص: حساسية طعام، مناسبة معيّنة، وغيرها."></textarea>
+                        </div>
+
+                        <label class="terms">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <span>أوافق على سياسة الحجز والإلغاء قبل 3 ساعات.</span>
+                        </label>
+                    </div>
+
+                    <!-- الازرار -->
+                    <div class="booking-actions">
+                        <button type="submit" class="b-btn">تأكيد الحجز ←</button>
+                        <button type="reset" class="b-btn b-btn--outline">مسح البيانات</button>
+                    </div>
+
+                </form>
+            </section>
+
+            <!-- ===== قبل ما تحجز (تحت النموذج) ===== -->
+            <section class="before" aria-label="معلومات قبل الحجز">
+                <div class="before__head">
+                    <h2>قبل ما تحجز</h2>
+                    <p>معلومات بتهمك قبل ما تأكد حجزك</p>
+                </div>
+
+                <div class="before__grid">
+                    <article class="before-card">
+                        <span class="before-card__icon">
+                            <i class="fi fi-rr-time-quarter-past"></i>
+                        </span>
+                        <h3>أوقات الدوام</h3>
+                        <p>يومياً من 9:00 ص حتى 2:00 ص، والجمعة من 1:00 م</p>
+                    </article>
+
+                    <article class="before-card">
+                        <span class="before-card__icon">
+                            <i class="fi fi-rr-users-alt"></i>
+                        </span>
+                        <h3>الحجوزات الكبيرة</h3>
+                        <p>لأكثر من 20 شخص تواصل معنا مباشرة لترتيب قسم المناسبات</p>
+                    </article>
+
+                    <article class="before-card">
+                        <span class="before-card__icon">
+                            <i class="fi fi-rr-time-delete"></i>
+                        </span>
+                        <h3>سياسة الإلغاء</h3>
+                        <p>يمكنك إلغاء الحجز أو تعديله قبل موعده بـ 3 ساعات</p>
+                    </article>
+
+                    <article class="before-card">
+                        <span class="before-card__icon">
+                            <i class="fi fi-rr-call-history"></i>
+                        </span>
+                        <h3>تواصل سريع</h3>
+                        <p><a href="https://wa.me/00201069435000">+20 10 69435000</a></p>
+                    </article>
+                </div>
+
+                <div class="before__cta">
+                    <p>حابب تشوف الأطباق قبل ما تيجي؟</p>
+                    <a href="menu.html" class="b-btn b-btn--light">تصفّح المنيو</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+    <footer>
+        <div class="footer_gredn">
+            <div class="footer_name">
+                <h2> Kian Restaurant & Café</h2>
+                <p> مطعم وكافيه في قلب الكوربة بمصر الجديدة، يجمع بين المأكولات السريعة والبيتزا والساندويتشات وركن قهوة
+                    متخصص، في أجواء هادئة تناسب الجلسات الطويلة. </p>
+            </div>
+            <div class="footer_link">
+                <h2>اقسام الموقع </h2>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html">المنيو</a></li>
+                    <li><a href="reservation.html">احجز طاولة</a></li>
+                    <li><a href="teem.html">الفريق العامل</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer_call">
+                <h2> معلومات التواصل </h2>
+                <ul>
+                    <li>
+
+                        <i class="fi fi-rr-land-layer-location"></i> 12 شارع عثمان بن عفان، ميدان صلاح الدين، الكوربة،
+                        مصر الجديدة
+                    </li>
+                    <li>
+                        <i class="fi fi-rr-phone-flip"></i>
+                        <a href="tel:+201069435000">+20 10 69435000</a>
+                    </li>
+                    <li>
+                        <i class="fi fi-brands-whatsapp"></i>
+                        <a href="https://wa.me/00201069435000">+20 10 69435000</a>
+                    </li>
+                    <li>
+                        <i class="fi fi-rr-at"></i>
+                        <a href="mailto:Mostafa_talaat85@yahoo.com">Mostafa_talaat85@yahoo.com </a>
+                    </li>
+                </ul>
+
+            </div>
+            <div>
+                <h2>موقعنا </h2>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5807.5659154870655!2d31.330732235003715!3d30.059819670061383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583fb00df99863%3A0x225dec137a3b59b1!2sKian%20Restaurant%20and%20Cafe!5e0!3m2!1sar!2s!4v1797622311556!5m2!1sar!2s"
+                    title="موقع مطعم كيان على الخريطة" style="border:0;" allowfullscreen loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <div class="footer_icon_scoshell">
+                    <a href="https://wa.me/00201069435000"><i class="fi fi-brands-whatsapp-circle"></i></a>
+
+                    <a href="https://www.instagram.com/kianrestaurantandcafe/"><i
+                            class="fi fi-brands-instagram-circle"></i> </a>
+
+                    <a href="https://www.facebook.com/kianrestaurant"><i class="fi fi-brands-facebook"></i></a>
+
+                    <a href="mailto:Mostafa_talaat85@yahoo.com"> <i class="fi fi-rr-at"></i> </a>
+                    <a href="https://www.tiktok.com/@kianrestaurant?_t=8qI1sXWK0md&_r=1"><i
+                            class="fi fi-brands-tiktok-circle"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="foorter_button">
+            <p>&copy; <span>2026</span> Kian Restaurant & Café</p>
+        </div>
+
+    </footer>
+
+    <script src="JS/cart.js"></script>
+</body>
+
+</html>
