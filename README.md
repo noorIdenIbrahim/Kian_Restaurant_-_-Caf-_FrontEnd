@@ -11,12 +11,12 @@ framework, or pre-built template.
 | Item | Details |
 |------|---------|
 | Course | Web Programming 1 |
-| Student Name | [Nooriden I.A.Ibrahim] |
-| Student ID | [#1320223728] |
-| Instructor | [Musbah J. Mousa] |
-| University | [AL-AQSA UNIVERSITY – Gaza] |
+| Student Name | Nooriden I.A.Ibrahim |
+| Student ID | 1320223728|
+| Instructor | Musbah J. Mousa |
+| University | AL-AQSA UNIVERSITY – Gaza |
 | Academic Term | First Semester 2026/2027 |
-| Submission Date | [12/22/2026] |
+| Submission Date | 12/22/2026 |
 
 ---
 
