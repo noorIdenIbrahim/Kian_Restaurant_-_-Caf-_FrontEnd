@@ -1,0 +1,471 @@
+
+/* ==> 1) راس الصفحة (Hero) */
+.menu-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 320px;
+    text-align: center;
+    background-image: url(../Image/gallery_1.jpg);
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.menu-hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(39, 21, 6, 0.6), #343131);
+}
+
+.menu-hero__content {
+    position: relative;
+    z-index: 2;
+}
+
+.menu-hero__tag {
+    display: inline-block;
+    padding: 4px 18px;
+    margin-bottom: 12px;
+    border: 1px solid #D8A25E;
+    border-radius: 30px;
+    color: #D8A25E;
+    font-size: 14px;
+    letter-spacing: 3px;
+    direction: ltr;
+}
+
+.menu-hero__title {
+    font-size: 36px;
+    color: #EEDF7A;
+    margin-bottom: 8px;
+}
+
+/* خط زخرفي تحت العنوان */
+.menu-hero__title::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    margin: 10px auto 0;
+    border-radius: 4px;
+    background: linear-gradient(to left, #A04747, #D8A25E);
+}
+
+.menu-hero__subtitle {
+    font-size: 15px;
+    color: #f3ecd0;
+}
+
+
+/* ==> 2) الحاوية العامة للمنيو
+   (مسافة تحت الشبكة عشان شريط السلة ما يغطي اخر الكروت) */
+.menu-wrapper {
+    padding: 40px 0 120px;
+}
+
+
+/* ==> 3) أزرار الفلترة */
+
+/* نخفي الـ radio الحقيقي، والـ label هو اللي بيبين كزر */
+.filter-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.filter-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 24px;
+    border: 1px solid rgba(216, 162, 94, 0.45);
+    border-radius: 40px;
+    background-color: rgba(255, 255, 255, 0.04);
+    color: #f3ecd0;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    border-color: #D8A25E;
+    color: #EEDF7A;
+    transform: translateY(-2px);
+}
+
+/* الزر المختار: ذهبي والكلام غامق */
+#cat-all:checked ~ .filters label[for="cat-all"],
+#cat-appetizers:checked ~ .filters label[for="cat-appetizers"],
+#cat-mains:checked ~ .filters label[for="cat-mains"],
+#cat-breakfast:checked ~ .filters label[for="cat-breakfast"],
+#cat-drinks:checked ~ .filters label[for="cat-drinks"],
+#cat-desserts:checked ~ .filters label[for="cat-desserts"] {
+    background-color: #D8A25E;
+    border-color: #D8A25E;
+    color: #343131;
+    box-shadow: 0 6px 18px rgba(216, 162, 94, 0.35);
+}
+
+/* اطار واضح لما المستخدم يتنقل بالكيبورد */
+#cat-all:focus-visible ~ .filters label[for="cat-all"],
+#cat-appetizers:focus-visible ~ .filters label[for="cat-appetizers"],
+#cat-mains:focus-visible ~ .filters label[for="cat-mains"],
+#cat-breakfast:focus-visible ~ .filters label[for="cat-breakfast"],
+#cat-drinks:focus-visible ~ .filters label[for="cat-drinks"],
+#cat-desserts:focus-visible ~ .filters label[for="cat-desserts"] {
+    outline: 2px solid #EEDF7A;
+    outline-offset: 3px;
+}
+
+/* الفلترة نفسها: نخفي الاطباق اللي مش من الفئة المختارة */
+#cat-appetizers:checked ~ .menu-grid .dish:not(.dish--appetizers),
+#cat-mains:checked ~ .menu-grid .dish:not(.dish--mains),
+#cat-breakfast:checked ~ .menu-grid .dish:not(.dish--breakfast),
+#cat-drinks:checked ~ .menu-grid .dish:not(.dish--drinks),
+#cat-desserts:checked ~ .menu-grid .dish:not(.dish--desserts) {
+    display: none;
+}
+
+
+/* ==> 4) شبكة الاطباق */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 26px;
+}
+
+
+/* ==> 5) كرت الطبق */
+/* الكرت فاتح (كريمي) فوق الخلفية الغامقة عشان الصور والاسعار يبانوا */
+.dish {
+    --cat: #A04747; /* لون الفئة (الاطباق الرئيسية)، بيتغير تحت لباقي الفئات */
+    display: flex;
+    flex-direction: column;
+    background-color: #FBF5E9;
+    border-top: 4px solid var(--cat);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: dishShow 0.4s ease;
+}
+
+/* لون مختلف لكل فئة (الخط اللي فوق الكرت) */
+.dish--appetizers {
+    --cat: #6f8f45;
+}
+
+.dish--drinks {
+    --cat: #3f8f8a;
+}
+
+.dish--desserts {
+    --cat: #D8A25E;
+}
+
+.dish--breakfast {
+    --cat: #8a5a9e;
+}
+
+.dish:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5);
+}
+
+/* صورة الطبق */
+.dish__img {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+    background-color: #2c2929;
+}
+
+.dish__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.dish:hover .dish__img img {
+    transform: scale(1.08);
+}
+
+/* صور فيها كتابة او لوجو فوق: نعرض الجزء اللي تحت منها */
+.dish__img img.pos-low {
+    object-position: center 75%;
+}
+
+/* الشارة فوق الصورة */
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 3px 12px;
+    border-radius: 20px;
+    background-color: var(--cat);
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* محتوى الكرت */
+.dish__body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 16px 18px 18px;
+}
+
+.dish__name {
+    font-size: 17px;
+    color: #343131;
+    margin-bottom: 6px;
+}
+
+.dish__desc {
+    flex-grow: 1;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #6d6259;
+    margin-bottom: 16px;
+}
+
+/* السعر والزر بنفس السطر */
+.dish__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(52, 49, 49, 0.2);
+}
+
+.dish__price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #A04747;
+}
+
+.dish__price small {
+    font-size: 12px;
+    color: #8a7a6a;
+}
+
+.dish__btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #343131;
+    border-radius: 30px;
+    background-color: #343131;
+    color: #EEDF7A;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dish__btn:hover {
+    background-color: #A04747;
+    border-color: #A04747;
+    color: #fff;
+}
+
+/* الصنف موجود بالطلب: زر بإطار بس، وكل ضغطة بتزود واحد */
+.dish__btn--added {
+    background-color: transparent;
+    border-color: #A04747;
+    color: #A04747;
+}
+
+/* الكرت اللي صنفه بالطلب بيتميز بإطار ذهبي */
+.dish:has(.dish__btn--added) {
+    box-shadow: 0 0 0 3px #D8A25E, 0 8px 22px rgba(0, 0, 0, 0.35);
+}
+
+
+/* ==> شريط السلة تحت الشاشة */
+.cart-bar {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: min(92%, 640px);
+    padding: 12px 14px 12px 22px;
+    border: 1px solid rgba(216, 162, 94, 0.5);
+    border-radius: 60px;
+    background-color: rgba(44, 41, 41, 0.96);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.5);
+    /* مخفي تحت الشاشة لحد ما ينضاف اول صنف */
+    transform: translate(-50%, 150%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.4s, opacity 0.4s;
+}
+
+.cart-bar--show {
+    transform: translate(-50%, 0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* نبضة صغيرة كل ما ينضاف صنف */
+.cart-bar--bump .cart-bar__icon {
+    animation: cartBump 0.4s ease;
+}
+
+@keyframes cartBump {
+    50% {
+        transform: scale(1.35);
+    }
+}
+
+.cart-bar__info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #f3ecd0;
+    font-size: 14px;
+}
+
+.cart-bar__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #A04747;
+    color: #EEDF7A;
+    font-size: 18px;
+}
+
+/* ايقونة flaticon نفسها: نشيل المسافة اللي تحتها عشان تكون بالنص */
+.cart-bar__icon i {
+    display: flex;
+    line-height: 1;
+}
+
+.cart-bar__info strong {
+    color: #D8A25E;
+    font-size: 16px;
+}
+
+.cart-bar__btn {
+    padding: 10px 22px;
+    border-radius: 40px;
+    background-color: #EEDF7A;
+    color: #343131;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.cart-bar__btn:hover {
+    background-color: #A04747;
+    color: #EEDF7A;
+}
+
+/* حركة ظهور الكرت لما تتغير الفئة */
+@keyframes dishShow {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==> 6) التجاوب مع الشاشات */
+@media (max-width: 1100px) {
+    .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .menu-hero {
+        min-height: 260px;
+    }
+
+    .menu-hero__title {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 520px) {
+    .cart-bar {
+        bottom: 12px;
+        padding: 10px 10px 10px 14px;
+        gap: 10px;
+    }
+
+    .cart-bar__info {
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .cart-bar__icon {
+        width: 34px;
+        height: 34px;
+        font-size: 15px;
+    }
+
+    .cart-bar__btn {
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dish__img {
+        height: 220px;
+    }
+
+    .filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+
+    .menu-hero__title {
+        font-size: 26px;
+    }
+
+    .menu-hero__subtitle {
+        font-size: 14px;
+    }
+}
