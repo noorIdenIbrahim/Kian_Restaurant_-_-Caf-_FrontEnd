@@ -97,14 +97,7 @@ Final Project/
     └── (site images)
 ```
 
-
 ---
-
-## Notes
-
-- The reservation and contact forms operate on the client side only. No data is
-  transmitted to or stored on a server.
-- All images are used for presentation purposes within this educational project.
 
 ---
 
