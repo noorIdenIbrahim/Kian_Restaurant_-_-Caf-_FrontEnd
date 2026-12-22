@@ -9,7 +9,6 @@
     <title>المنيو | Kian Restaurant & Café</title>
     <link rel="stylesheet" href="CSS/style.css">
     <link rel="stylesheet" href="CSS/menu.css">
-    <link rel="stylesheet" href="CSS/footer.css">
     <link rel="icon" href="Image/Logo.jpg">
 
     <link rel='stylesheet'
@@ -20,7 +19,6 @@
 <body>
     <header>
 
-        <!-- زر القائمة (يظهر فقط على الشاشات الصغيرة) -->
         <input type="checkbox" id="menu-toggle">
         <label for="menu-toggle" class="menu-icon">&#9776;</label>
         <label for="menu-toggle" class="overlay"></label>
@@ -42,7 +40,6 @@
             </ul>
         </nav>
 
-        <!-- سلة الطلب: لونها بيتغير لما يكون فيها اصناف -->
         <a href="reservation.html#order" class="nav-cart" id="navCart" aria-label="سلة الطلب فاضية">
             <i class="fi fi-rr-shopping-cart" aria-hidden="true"></i>
             <span class="nav-cart__count" id="navCartCount">0</span>
@@ -50,7 +47,7 @@
 
     </header>
     <main>
-        <!-- ===== راس الصفحة ===== -->
+        <!-- راس الصفحة -->
         <section class="menu-hero">
             <div class="menu-hero__overlay"></div>
             <div class="menu-hero__content container">
@@ -62,8 +59,7 @@
 
         <div class="container menu-wrapper">
 
-            <!-- ===== أزرار الفلترة (CSS فقط بدون JavaScript) =====
-                 كل input مخفي، والـ label هو الزر اللي بيضغط عليه المستخدم -->
+            <!-- أزرار الفلترة -->
             <input class="filter-input" type="radio" name="category" id="cat-all" checked>
             <input class="filter-input" type="radio" name="category" id="cat-appetizers">
             <input class="filter-input" type="radio" name="category" id="cat-mains">
@@ -80,10 +76,10 @@
                 <label class="filter-btn" for="cat-desserts">حلويات</label>
             </div>
 
-            <!-- ===== شبكة الأطباق =====-->
+            <!-- شبكة الأطباق -->
 
             <section class="menu-grid" aria-label="قائمة الأطباق">
-                <!-- ===== مقبّلات ===== -->
+                <!-- مقبّلات -->
 
                 <article class="dish dish--appetizers">
                     <div class="dish__img">
@@ -161,7 +157,7 @@
                     </div>
                 </article>
 
-                <!-- ===== أطباق رئيسية ===== -->
+                <!-- أطباق رئيسية -->
 
                 <article class="dish dish--mains">
                     <div class="dish__img">
@@ -452,7 +448,7 @@
                     </div>
                 </article>
 
-                <!-- ===== فطار ===== -->
+                <!-- فطار -->
 
                 <article class="dish dish--breakfast">
                     <div class="dish__img">
@@ -484,7 +480,7 @@
                     </div>
                 </article>
 
-                <!-- ===== مشروبات ===== -->
+                <!-- مشروبات -->
 
                 <article class="dish dish--drinks">
                     <div class="dish__img">
@@ -531,7 +527,7 @@
                     </div>
                 </article>
 
-                <!-- ===== حلويات ===== -->
+                <!-- حلويات -->
 
                 <article class="dish dish--desserts">
                     <div class="dish__img">
@@ -656,7 +652,7 @@
             </section>
 
         </div>
-        <!-- ===== شريط السلة (بيظهر لما تضيف صنف) ===== -->
+        <!-- شريط السلة -->
         <div class="cart-bar" id="cartBar" role="status" aria-live="polite">
             <div class="cart-bar__info">
                 <span class="cart-bar__icon" aria-hidden="true"><i class="fi fi-rr-shopping-cart"></i></span>
