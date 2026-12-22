@@ -8,7 +8,6 @@
         content="مطعم كيان في الكوربة بمصر الجديدة: بيتزا وبرجر وساندويشات وقهوة ومشروبات باردة وساخنة، وحجز طاولات">
     <title>احجز طاولة | Kian Restaurant & Café</title>
     <link rel="stylesheet" href="CSS/style.css">
-    <link rel="stylesheet" href="CSS/footer.css">
     <link rel="stylesheet" href="CSS/reservation.css">
     <link rel="icon" href="Image/Logo.jpg">
 
@@ -20,7 +19,6 @@
 <body>
     <header>
 
-        <!-- زر القائمة (يظهر فقط على الشاشات الصغيرة) -->
         <input type="checkbox" id="menu-toggle">
         <label for="menu-toggle" class="menu-icon">&#9776;</label>
         <label for="menu-toggle" class="overlay"></label>
@@ -42,7 +40,6 @@
             </ul>
         </nav>
 
-        <!-- سلة الطلب: لونها بيتغير لما يكون فيها اصناف -->
         <a href="reservation.html#order" class="nav-cart" id="navCart" aria-label="سلة الطلب فاضية">
             <i class="fi fi-rr-shopping-cart" aria-hidden="true"></i>
             <span class="nav-cart__count" id="navCartCount">0</span>
@@ -51,7 +48,7 @@
     </header>
     <main class="booking">
 
-        <!-- ===== راس الصفحة ===== -->
+        <!-- راس الصفحة -->
         <section class="booking-hero">
             <div class="container booking-hero__content">
 
@@ -63,7 +60,7 @@
 
         <div class="container">
 
-            <!-- ===== كرت الحجز ===== -->
+            <!-- كرت الحجز -->
             <section class="booking-card" aria-label="نموذج الحجز">
                 <div class="booking-success" id="bookingSuccess" hidden>
                     <span class="booking-success__icon" aria-hidden="true">✓</span>
@@ -75,7 +72,6 @@
 
                 <form id="reservationForm" action="#" method="post">
 
-                    <!-- الخطوة 1 -->
                     <div class="step">
                         <div class="step__head">
                             <span class="step__num">1</span>
@@ -105,8 +101,6 @@
                             </div>
                         </div>
                     </div>
-
-                    <!-- الخطوة 2 -->
 
                     <div class="step">
                         <div class="step__head">
@@ -144,7 +138,6 @@
                         </div>
                     </div>
 
-                    <!-- الخطوة 3 -->
                     <div class="step">
                         <div class="step__head">
                             <span class="step__num">3</span>
@@ -154,7 +147,6 @@
                             </div>
                         </div>
 
-                        <!-- أزرار راديو: اختيار واحد فقط -->
                         <fieldset>
                             <legend>نوع الجلسة <span class="required" aria-hidden="true">*</span></legend>
                             <div class="choices">
@@ -182,7 +174,6 @@
                             </div>
                         </fieldset>
 
-                        <!-- مربعات اختيار: اختيار متعدد -->
                         <fieldset>
                             <legend>خدمات إضافية (اختياري)</legend>
                             <div class="choices">
@@ -211,7 +202,6 @@
                         </fieldset>
                     </div>
 
-                    <!-- الخطوة 4: الطلب من المنيو (اختياري) -->
                     <div class="step" id="order">
                         <div class="step__head">
                             <span class="step__num">4</span>
@@ -221,15 +211,12 @@
                             </div>
                         </div>
 
-                        <!-- لما تكون السلة فاضية -->
                         <div class="order-empty" id="orderEmpty">
                             <span class="order-empty__icon" aria-hidden="true"><i
                                     class="fi fi-rr-shopping-cart"></i></span>
                             <p>لسا ما اخترت أي صنف. الطلب مش إجباري، وتقدر تحجز طاولة بس.</p>
                             <a href="menu.html" class="b-btn b-btn--outline b-btn--sm">اختر من المنيو</a>
                         </div>
-
-                        <!-- لما يكون فيها اصناف (بتنبنى بـ JavaScript) -->
 
                         <div class="order-box" id="orderBox" hidden>
                             <ul class="order-list" id="orderList"></ul>
@@ -246,7 +233,6 @@
                         <input type="hidden" name="order" id="orderInput">
                     </div>
 
-                    <!-- الخطوة 5 -->
                     <div class="step">
                         <div class="step__head">
                             <span class="step__num">5</span>
@@ -268,7 +254,6 @@
                         </label>
                     </div>
 
-                    <!-- الازرار -->
                     <div class="booking-actions">
                         <button type="submit" class="b-btn">تأكيد الحجز ←</button>
                         <button type="reset" class="b-btn b-btn--outline">مسح البيانات</button>
@@ -277,7 +262,7 @@
                 </form>
             </section>
 
-            <!-- ===== قبل ما تحجز (تحت النموذج) ===== -->
+            <!-- قبل ما تحجز -->
             <section class="before" aria-label="معلومات قبل الحجز">
                 <div class="before__head">
                     <h2>قبل ما تحجز</h2>
